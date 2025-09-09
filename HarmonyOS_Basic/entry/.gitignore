@@ -1,0 +1,13 @@
+/node_modules
+/oh_modules
+/.preview
+/build
+/.cxx
+/.test
+/.idea
+**/build
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+/.hvigor
