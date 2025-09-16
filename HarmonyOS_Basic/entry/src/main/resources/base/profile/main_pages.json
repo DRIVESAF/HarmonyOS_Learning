@@ -1,5 +1,11 @@
 {
   "src": [
-    "pages/Index"
+    "pages/Index",
+    "pages/components/TextComponentPage",
+    "pages/components/ImageComponentPage",
+    "pages/components/InputComponentPage",
+    "pages/components/ButtonComponentPage",
+    "pages/components/ListComponentPage",
+    "pages/components/CustomComponentPage"
   ]
 }
